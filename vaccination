@@ -1,0 +1,10 @@
+#include <stdio.h>
+int main()
+{
+    unsigned int age;
+    printf("enter your age to check eligibility of vaccination");
+    scanf("%u",&age);
+    (age>=12)?printf("\n eligible"):printf("\n not eligible");
+    return 0;
+
+}
